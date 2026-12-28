@@ -51,7 +51,7 @@ public class MenuScreen extends Screen {
         if (mx < left() || mx > left() + W || i < 0 || i >= NAMES.length) return false;
         switch (i) {
             case 0 -> { place(); close(); }
-            Kopiarka.remove();
+case 1 -> Kopiarka.remove();
             case 2 -> {
                 String v = "-  " + seconds + " s  +";
                 boolean minus = mx < left() + W - 14 - textRenderer.getWidth(v) / 2.0;
